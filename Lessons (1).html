@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | MAPEH 10: Performing Arts — Agatha Janne Babia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        stage: {
+                            dark: '#140507',
+                            navy: '#24080c',
+                            velvet: '#5e0b15',
+                            crimson: '#8a1120',
+                            gold: '#f5b942',
+                            amber: '#d97706',
+                            cream: '#fdf8f0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #fdf6ec;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .spotlight-bg {
+            background: #000000;
+        }
+        .velvet-card {
+            background: linear-gradient(145deg, rgba(46, 10, 16, 0.94), rgba(26, 6, 9, 0.98));
+            border: 1px solid rgba(245, 185, 66, 0.28);
+            box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.75);
+        }
+        .velvet-card:hover {
+            border-color: rgba(245, 185, 66, 0.65);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #140507; }
+        ::-webkit-scrollbar-thumb { background: #7f1d1d; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f5b942; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col spotlight-bg selection:bg-amber-400 selection:text-stage-dark">
+
+    <!-- Top Gold Navigation Bar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#f5b942] border-b border-black/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 text-left group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-red-700 p-0.5 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-[#24080c] rounded-[10px] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M4 5c0-1.1.9-2 2-2h6c1.1 0 2 .9 2 2v5c0 3.3-2.7 6-6 6s-6-2.7-6-6V5z"/>
+                                <path d="M7 8h.01M11 8h.01M7 11.5c1 1 3 1 4 0"/>
+                                <path d="M14 9h4c1.1 0 2 .9 2 2v4c0 3.3-2.7 6-6 6-1.4 0-2.7-.5-3.7-1.3"/>
+                                <path d="M14 16c1-.8 2.5-.8 3.5 0"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg sm:text-xl tracking-wide text-black block leading-none">ENTABLADO 10</span>
+                        <span class="text-[11px] uppercase tracking-widest text-black/75 font-medium">MAPEH 10 • Performing Arts</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-1.5 bg-black/10 p-1.5 rounded-2xl border border-black/20" aria-label="Main Navigation">
+                    <a href="index.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-black/80 hover:text-black hover:bg-black/10 transition-all">Home</a>
+                    <a href="lessons.html" class="px-4 py-2 rounded-xl text-sm font-bold bg-black text-[#f5b942] shadow-md">Lessons</a>
+                    <a href="activities.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-black/80 hover:text-black hover:bg-black/10 transition-all">Activities & Games</a>
+                    <a href="resources.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-black/80 hover:text-black hover:bg-black/10 transition-all">Resources</a>
+                    <a href="about.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-black/80 hover:text-black hover:bg-black/10 transition-all">About Creator</a>
+                </nav>
+
+                <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2.5 rounded-xl bg-black/10 border border-black/30 text-black" aria-label="Open Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-black/20 space-y-1.5">
+                <a href="index.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-black/80 hover:bg-black/10">Home</a>
+                <a href="lessons.html" class="block w-full px-4 py-3 rounded-xl text-sm font-bold bg-black text-[#f5b942]">Lessons</a>
+                <a href="activities.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-black/80 hover:bg-black/10">Activities & Mini-Games</a>
+                <a href="resources.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-black/80 hover:bg-black/10">Resources & Flashcards</a>
+                <a href="about.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-black/80 hover:bg-black/10">About Creator (Agatha)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT: PAGE 2 (LESSONS) -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-14">
+        <div class="border-b border-amber-400/25 pb-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">MAPEH 10 • Quarter 4 Module</span>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Original Performance with the Use of Media</h1>
+            <p class="text-amber-100/85 mt-3 max-w-3xl text-sm sm:text-base leading-relaxed">
+                In Grade 10 MAPEH, Performing Arts focuses on how theater, opera, and musical plays combine live performance with multimedia, visual design, and music to tell meaningful stories.
+            </p>
+        </div>
+
+        <!-- NEW SECTION 1: ELEMENTS & PRINCIPLES OF PERFORMANCE -->
+        <div class="space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">MAPEH 10 Foundation</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Elements &amp; Principles of Performance</h2>
+                <p class="text-sm text-amber-100/80 mt-1">How visual, kinetic, auditory, and technical elements work together with artistic choices to shape mood, focus, and meaning on stage.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Visual Element • Line</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Line</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Guides the audience's eye across the stage through set architecture, light beams, actor postures, and floor patterns—straight lines suggest strength or tension, while curved lines feel fluid or regal.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Visual Element • Color</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Color</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Establishes emotional tone and symbolic meaning through costumes, sets, and gels—warm reds and golds evoke passion or royalty, while cool blues suggest mystery, sorrow, or sea voyages.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Visual Element • Texture</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Texture</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Adds tactile richness to costumes, props, and scenery—velvet curtains, rough stone, distressed fabrics, or glossy metallic surfaces signal era, wealth, or hardship.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Visual Element • Shape &amp; Form</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Shape &amp; Form</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed"><strong>Shape</strong> defines 2D silhouettes (backdrops, projections, shadows), while <strong>form</strong> gives 3D depth and volume (sculpted sets, props, and bodies in space).</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Design Principle • Balance</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Balance</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Distributes visual weight across the stage—symmetrical staging creates formality and order, while asymmetrical blocking builds suspense, hierarchy, or conflict.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Kinetic Element • Movement</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Movement</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Encompasses blocking, gesture, tempo, and choreography—sharp, fast movements heighten urgency, while slow, deliberate motion builds solemnity or suspense.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Auditory Element • Sound</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Sound</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Includes vocal delivery, live or recorded music, sound effects, and silence—shaping atmosphere, pacing transitions, and reinforcing dramatic stakes.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2 border-amber-400/50">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Technical &amp; Artistic Synthesis</span>
+                    <h3 class="font-serif text-lg font-bold text-white">Lighting, Sound &amp; Staging</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">Spotlights narrow <strong>focus</strong>, soundscapes and color palettes set <strong>mood</strong>, and scenic staging anchors <strong>meaning</strong> so artistic intent reaches the audience clearly.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Famous Musicals & Performing Arts Examples (With Preserved Illustrated Posters) -->
+        <div class="space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Spotlight Gallery</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Iconic Examples of Performing Arts & Musicals</h2>
+                <p class="text-sm text-amber-100/80 mt-1">Explore globally acclaimed and beloved Filipino musicals that showcase storytelling through song and stagecraft.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Musical Card 1: HAMILTON -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#14110b] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="hamGlow" cx="50%" cy="48%" r="55%">
+                                    <stop offset="0%" stop-color="#f59e0b"/>
+                                    <stop offset="65%" stop-color="#92400e"/>
+                                    <stop offset="100%" stop-color="#14110b"/>
+                                </radialGradient>
+                            </defs>
+                            <rect width="400" height="220" fill="url(#hamGlow)"/>
+                            <polygon points="200,22 222,82 286,82 234,120 254,182 200,144 146,182 166,120 114,82 178,82" fill="#0f0c08" stroke="#fde68a" stroke-width="2"/>
+                            <circle cx="200" cy="46" r="7" fill="#fde68a"/>
+                            <path d="M192 84 L195 56 L205 56 L208 84 Z" fill="#fde68a"/>
+                            <path d="M204 59 L224 34" stroke="#fde68a" stroke-width="3.5" stroke-linecap="round"/>
+                            <text x="200" y="205" text-anchor="middle" fill="#fef3c7" font-family="Georgia, serif" font-size="18" font-weight="bold" letter-spacing="5">HAMILTON</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-300 text-xs font-bold">Broadway Hip-Hop Musical</span>
+                                <span class="text-xs text-amber-200/70">2015</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">Hamilton: An American Musical</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Music, Lyrics & Book by Lin-Manuel Miranda</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                A revolutionary sung-and-rapped-through biographical musical telling the story of Founding Father Alexander Hamilton. It blends hip-hop, R&B, pop, and traditional show tunes with diverse casting and a rotating turntable stage.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> Sung-through narrative, leitmotifs, turntable choreography, historical drama.
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Musical Card 2: ANG HULING EL BIMBO -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#16192c] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="ahebSky" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#1e1b4b"/>
+                                    <stop offset="60%" stop-color="#6d28d9"/>
+                                    <stop offset="100%" stop-color="#db2777"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="220" fill="url(#ahebSky)"/>
+                            <circle cx="200" cy="105" r="56" fill="#fde047" opacity="0.9"/>
+                            <g fill="#110d24">
+                                <circle cx="155" cy="115" r="8"/>
+                                <path d="M145 165 L149 126 L161 126 L165 165 Z"/>
+                                <circle cx="200" cy="110" r="8"/>
+                                <path d="M190 165 L194 121 L206 121 L210 165 Z"/>
+                                <circle cx="245" cy="115" r="8"/>
+                                <path d="M235 165 L239 126 L251 126 L255 165 Z"/>
+                            </g>
+                            <line x1="162" y1="142" x2="188" y2="122" stroke="#110d24" stroke-width="4" stroke-linecap="round"/>
+                            <rect x="0" y="165" width="400" height="55" fill="#0f0a1e"/>
+                            <text x="200" y="196" text-anchor="middle" fill="#fde047" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2">ANG HULING EL BIMBO</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-red-600/30 text-amber-200 text-xs font-bold">Original Filipino Musical</span>
+                                <span class="text-xs text-amber-200/70">2018</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">Ang Huling El Bimbo</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Featuring the Music of Eraserheads • Full House Theater Co.</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                A landmark Filipino jukebox musical weaving the iconic songs of the Eraserheads into an emotional story of friendship, youth, tragedy, and redemption among college friends Hector, Emman, Anthony, and Joy.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> OPM Jukebox storytelling, dual-timeline staging, ensemble choreography.
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Musical Card 3: EPIC: THE MUSICAL -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#071926] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="epicSea" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#082f49"/>
+                                    <stop offset="55%" stop-color="#0369a1"/>
+                                    <stop offset="100%" stop-color="#020617"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="220" fill="url(#epicSea)"/>
+                            <circle cx="200" cy="82" r="52" fill="#38bdf8" opacity="0.22"/>
+                            <polyline points="235,18 218,56 232,58 212,96" fill="none" stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M125 142 Q200 162 275 142 L258 158 Q200 170 142 158 Z" fill="#09111e"/>
+                            <line x1="200" y1="74" x2="200" y2="148" stroke="#e0f2fe" stroke-width="3"/>
+                            <path d="M202 78 Q246 105 202 135 Z" fill="#f0f9ff" opacity="0.9"/>
+                            <path d="M0 158 Q50 146 100 158 T200 158 T300 158 T400 158 V220 H0 Z" fill="#061424"/>
+                            <text x="200" y="198" text-anchor="middle" fill="#7dd3fc" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="3">EPIC: THE MUSICAL</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-300 text-xs font-bold">Concept Musical Saga</span>
+                                <span class="text-xs text-amber-200/70">2022–2024</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">EPIC: The Musical</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Created by Jorge Rivera-Herrans</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                A modern sung-through concept musical adapting Homer's <em>The Odyssey</em> across nine dramatic sagas. Known for its orchestral-meets-video-game instrumentation, character motifs, and global animatic community.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> Character instrument signatures, saga structure, vocal storytelling.
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Musical Card 4: MISS SAIGON & LES MISÉRABLES -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#230912] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="220" fill="#2a0a16"/>
+                            <circle cx="200" cy="95" r="64" fill="#f43f5e" opacity="0.22"/>
+                            <path d="M135 155 Q200 35 265 155" stroke="#fda4af" stroke-width="6" fill="none" stroke-linecap="round"/>
+                            <path d="M155 155 Q200 65 245 155" stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round"/>
+                            <text x="200" y="196" text-anchor="middle" fill="#fecdd3" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2">MISS SAIGON & LES MIS</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-300 text-xs font-bold">World Stage & Filipino Pride</span>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">Miss Saigon & Les Misérables</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Boublil & Schönberg • Starring Lea Salonga</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                Highlighted in MAPEH 10 for showcasing world-class Filipino vocal excellence on Broadway and London's West End, led by Tony Award winner Lea Salonga as Kim, Éponine, and Fantine.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> Mega-musical staging, operatic belting, global Filipino representation.
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Musical Card 5: RAK OF AEGIS -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#1a1528] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="220" fill="#1e1b4b"/>
+                            <g stroke="#38bdf8" stroke-width="2" opacity="0.6">
+                                <line x1="90" y1="30" x2="82" y2="55"/>
+                                <line x1="150" y1="20" x2="142" y2="45"/>
+                                <line x1="250" y1="25" x2="242" y2="50"/>
+                                <line x1="310" y1="35" x2="302" y2="60"/>
+                            </g>
+                            <polygon points="110,125 200,72 290,125" fill="#f59e0b"/>
+                            <rect x="130" y="125" width="140" height="45" fill="#312e81"/>
+                            <path d="M0 165 Q100 155 200 165 T400 165 V220 H0 Z" fill="#0284c7" opacity="0.7"/>
+                            <text x="200" y="200" text-anchor="middle" fill="#fef08a" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="3">RAK OF AEGIS</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="px-2.5 py-1 rounded-md bg-red-600/30 text-amber-200 text-xs font-bold">PETA Original Musical</span>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">Rak of Aegis</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Philippine Educational Theater Association (PETA)</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                Set in flooded Barangay Venizia, this hit Pinoy rock comedy musical celebrates Filipino resilience, community spirit, and humor powered by the powerhouse ballads of the band Aegis.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> Pinoy rock vocals, interactive flood-stage set design, social comedy.
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Musical Card 6: NOLI ME TANGERE: THE OPERA -->
+                <article class="velvet-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="w-full h-52 bg-[#23170d] relative overflow-hidden border-b border-amber-400/25">
+                        <svg viewBox="0 0 400 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="220" fill="#27180c"/>
+                            <path d="M120 145 Q160 130 200 145 Q240 130 280 145 V165 Q240 150 200 165 Q160 150 120 165 Z" fill="#fef3c7"/>
+                            <path d="M205 140 Q235 85 268 42 Q245 92 212 142 Z" fill="#fbbf24"/>
+                            <line x1="202" y1="146" x2="262" y2="48" stroke="#d97706" stroke-width="2"/>
+                            <text x="200" y="198" text-anchor="middle" fill="#fde68a" font-family="Georgia, serif" font-size="15" font-weight="bold" letter-spacing="2">NOLI ME TANGERE OPERA</text>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-300 text-xs font-bold">First Full-Length Filipino Opera</span>
+                            <h3 class="font-serif text-2xl font-bold text-white mt-2">Noli Me Tangere: The Opera</h3>
+                            <p class="text-xs text-amber-300 font-medium mt-0.5">Music by Felipe Padilla de León • Libretto by Guillermo Tolentino</p>
+                            <p class="text-sm text-amber-100/85 mt-3 leading-relaxed">
+                                Based on Dr. José Rizal's novel, this landmark 1957 opera translates Crisostomo Ibarra and Maria Clara's story into classical Western operatic form with Tagalog libretto.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 text-xs text-amber-200/85">
+                            <strong>Key Elements:</strong> Classical aria & recitative, Filipino heritage literature, orchestral score.
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Philippine Theater & Performing Groups -->
+        <div class="space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">MAPEH 10 Core Topic 1</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Philippine Theater & Performing Groups</h2>
+                <p class="text-sm text-amber-100/80 mt-1">Major theater companies that shaped contemporary Philippine performing arts.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1967 by Cecile Guidote-Alvarez</span>
+                    <h3 class="font-serif text-xl font-bold text-white">PETA (Philippine Educational Theater Association)</h3>
+                    <p class="text-sm text-amber-100/85">Uses theater for education, social awareness, and community empowerment. Known for <em>Rak of Aegis</em> and <em>Caredivas</em>.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1987 • Resident Co. of CCP</span>
+                    <h3 class="font-serif text-xl font-bold text-white">Tanghalang Pilipino</h3>
+                    <p class="text-sm text-amber-100/85">The resident drama company of the Cultural Center of the Philippines, staging Filipino classics and historical dramas like <em>Mabining Mandirigma</em>.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1967 by Zeneida Amador</span>
+                    <h3 class="font-serif text-xl font-bold text-white">Repertory Philippines</h3>
+                    <p class="text-sm text-amber-100/85">Pioneered English-language Broadway and West End plays in Manila and trained international stars like Lea Salonga.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1990s</span>
+                    <h3 class="font-serif text-xl font-bold text-white">Trumpets</h3>
+                    <p class="text-sm text-amber-100/85">Asia's first professional gospel theater group, creating wholesome family musicals like <em>The Lion, the Witch, and the Wardrobe</em> and <em>Joseph the Dreamer</em>.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1994 by Monique Wilson</span>
+                    <h3 class="font-serif text-xl font-bold text-white">New Voice Company</h3>
+                    <p class="text-sm text-amber-100/85">Known for bold, thought-provoking social theater tackling gender equality, human rights, and contemporary issues.</p>
+                </div>
+                <div class="velvet-card rounded-2xl p-5 space-y-2">
+                    <span class="text-xs font-bold text-amber-400">Founded 1999 by Karla Gutierrez</span>
+                    <h3 class="font-serif text-xl font-bold text-white">Philippine Opera Company (POC)</h3>
+                    <p class="text-sm text-amber-100/85">Dedicated to developing classical opera singers and bringing opera closer to young Filipino audiences through productions like <em>Harana</em>.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roles in a Stage Production -->
+        <div class="velvet-card rounded-3xl p-6 sm:p-8 space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">MAPEH 10 Core Topic 2</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Roles in a Stage Production</h2>
+                <p class="text-sm text-amber-100/80 mt-1">Every theatrical production relies on behind-the-scenes creatives, technical leads, and on-stage performers collaborating from rehearsal to opening night.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🎬</div>
+                    <h4 class="font-bold text-amber-300">Director</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">The overall artistic visionary who guides actors' blocking, emotional interpretation, pacing, and unifies all technical elements.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">✍️</div>
+                    <h4 class="font-bold text-amber-300">Playwright</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Writes the script, dialogue, character arcs, and stage directions that form the literary foundation of the play.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🎟️</div>
+                    <h4 class="font-bold text-amber-300">Producer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Secures funding, rights, venues, and key creative personnel while overseeing the business and overall feasibility of the production.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🎧</div>
+                    <h4 class="font-bold text-amber-300">Stage Manager</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Runs rehearsals, records blocking and cues in the prompt book, and calls lighting, sound, and entrance cues live during performances.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🏛️</div>
+                    <h4 class="font-bold text-amber-300">Set Designer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Builds the physical world of the stage—backdrops, props, platforms, and scenery that establish time, place, and spatial flow.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🔦</div>
+                    <h4 class="font-bold text-amber-300">Lighting Designer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Uses color, intensity, spotlights, and shadows to create mood, focus audience attention, and signify time of day or location shifts.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">👗</div>
+                    <h4 class="font-bold text-amber-300">Costume Designer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Designs outfits, fabrics, and accessories that reflect each character's personality, historical era, social status, and movement needs.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🔊</div>
+                    <h4 class="font-bold text-amber-300">Sound Designer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Shapes acoustic clarity, actor microphones, background ambience, and sound effects so every word and cue lands cleanly.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">💄</div>
+                    <h4 class="font-bold text-amber-300">Makeup Designer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Creates stage makeup, hair, aging effects, wounds, or fantasy prosthetics that remain expressive under bright theater lights.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">💃</div>
+                    <h4 class="font-bold text-amber-300">Choreographer</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Creates dance routines, stage combat/movement patterns, and stylized ensemble sequences that match rhythm and emotion.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-red-950/50 border border-amber-400/20">
+                    <div class="text-xl mb-1">🎭</div>
+                    <h4 class="font-bold text-amber-300">Actors (On-Stage Performers)</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Bring characters to life on stage using voice, projection, expression, movement, and active listening with fellow performers.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-amber-400/10 border border-amber-400/35">
+                    <div class="text-xl mb-1">🤝</div>
+                    <h4 class="font-bold text-amber-300">Rehearsal to Opening Night</h4>
+                    <p class="text-xs text-amber-100/85 mt-1">Starts with table reads and blocking, integrates design prototypes and tech/dress rehearsals, and peaks in live audience collaboration on opening night.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW SECTION 3: THEATRICAL FORMS & MEDIA INTEGRATION -->
+        <div class="space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">MAPEH 10 Core Topic 3</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Theatrical Forms &amp; Media Integration</h2>
+                <p class="text-sm text-amber-100/80 mt-1">From classic dramatic genres and heritage Philippine forms to modern productions enriched with digital media and projections.</p>
+            </div>
+
+            <!-- Classic & Dramatic Forms -->
+            <div class="space-y-3">
+                <h3 class="font-serif text-xl font-bold text-amber-300">Classic &amp; Dramatic Forms</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="velvet-card rounded-2xl p-4 space-y-1.5">
+                        <h4 class="font-bold text-white">Tragedy</h4>
+                        <p class="text-xs text-amber-100/85 leading-relaxed">Serious drama centered on moral struggles, fatal flaws, or fate leading to a poignant or downfall-driven resolution.</p>
+                    </div>
+                    <div class="velvet-card rounded-2xl p-4 space-y-1.5">
+                        <h4 class="font-bold text-white">Comedy</h4>
+                        <p class="text-xs text-amber-100/85 leading-relaxed">Lighthearted theater using wit, satire, mistaken identity, and lively timing to entertain and often end happily.</p>
+                    </div>
+                    <div class="velvet-card rounded-2xl p-4 space-y-1.5">
+                        <h4 class="font-bold text-white">Drama</h4>
+                        <p class="text-xs text-amber-100/85 leading-relaxed">Realistic or everyday human conflict exploring relationships, choices, and social realities without exaggerated spectacle.</p>
+                    </div>
+                    <div class="velvet-card rounded-2xl p-4 space-y-1.5">
+                        <h4 class="font-bold text-white">Melodrama</h4>
+                        <p class="text-xs text-amber-100/85 leading-relaxed">Heightened emotional storytelling with clear heroes and villains, suspenseful twists, and dramatic musical underscoring.</p>
+                    </div>
+                    <div class="velvet-card rounded-2xl p-4 space-y-1.5">
+                        <h4 class="font-bold text-white">Musical Theater</h4>
+                        <p class="text-xs text-amber-100/85 leading-relaxed">Blends spoken dialogue, acting, song, and dance to advance plot and character emotion (such as <em>Hamilton</em> and <em>Ang Huling El Bimbo</em>).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Philippine Theatrical & Dance Forms + Media Integration -->
+            <div class="grid lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 velvet-card rounded-2xl p-6 space-y-4">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">Traditional &amp; Historical Philippine Forms</h3>
+                    <div class="grid sm:grid-cols-2 gap-3.5 text-xs text-amber-100/85">
+                        <div class="p-3.5 rounded-xl bg-red-950/50 border border-amber-400/20">
+                            <strong class="text-white text-sm block mb-1">Sarswela</strong>
+                            A Filipino musical comedy or drama with spoken dialogue, alternating songs, and romantic or social themes rooted in Philippine life.
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-red-950/50 border border-amber-400/20">
+                            <strong class="text-white text-sm block mb-1">Senakulo</strong>
+                            A traditional dramatic reenactment of the Passion, death, and resurrection of Jesus Christ, performed especially during Lent.
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-red-950/50 border border-amber-400/20">
+                            <strong class="text-white text-sm block mb-1">Moro-Moro / Komedya</strong>
+                            Verse-based theatrical spectacle featuring grand costumes, stylized choreography, and clash narratives between Christians and Moros.
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-red-950/50 border border-amber-400/20">
+                            <strong class="text-white text-sm block mb-1">Bodabil &amp; Folk Dance</strong>
+                            <strong>Bodabil</strong> brought variety acts, comedy skits, songs, and dances to Filipino stages, while <strong>folk dance</strong> preserves regional heritage and movement traditions.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 velvet-card rounded-2xl p-6 space-y-4 border-amber-400/45">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">Original Performances Using Media</h3>
+                    <p class="text-xs text-amber-100/85 leading-relaxed">
+                        In MAPEH 10, contemporary creators pair live theater with modern media to expand storytelling possibilities:
+                    </p>
+                    <ul class="space-y-2.5 text-xs text-amber-100/90">
+                        <li class="p-3 rounded-xl bg-amber-400/10 border border-amber-400/25">
+                            <strong class="text-amber-300">Projections &amp; Visuals:</strong> LED screens, video backdrops, and animatics shift settings instantly and reveal inner thoughts.
+                        </li>
+                        <li class="p-3 rounded-xl bg-amber-400/10 border border-amber-400/25">
+                            <strong class="text-amber-300">Soundscapes &amp; Digital Stagecraft:</strong> Layered audio cues, synthesized effects, and synchronized lighting transitions heighten tension and immersion.
+                        </li>
+                        <li class="p-3 rounded-xl bg-amber-400/10 border border-amber-400/25">
+                            <strong class="text-amber-300">Multimedia Storytelling:</strong> Combines live acting and music with recorded media so student and professional ensembles can stage bold, imaginative worlds.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Red & Gold Footer -->
+    <footer class="border-t border-amber-400/25 bg-[#0e0305] py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-serif font-bold text-amber-300 text-base">ENTABLADO 10 — MAPEH 10 Performing Arts</p>
+                <p class="text-xs text-amber-100/70 mt-0.5">Created with passion by <strong>Agatha Janne Babia</strong> • Grade 10 CAELUS • TLE Project</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 text-xs font-semibold text-amber-200/85">
+                <a href="index.html" class="hover:text-amber-400">Home</a>
+                <span>•</span>
+                <a href="lessons.html" class="text-amber-400 underline">Lessons</a>
+                <span>•</span>
+                <a href="activities.html" class="hover:text-amber-400">Activities</a>
+                <span>•</span>
+                <a href="resources.html" class="hover:text-amber-400">Resources</a>
+                <span>•</span>
+                <a href="about.html" class="hover:text-amber-400">About</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

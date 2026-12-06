@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities & Games | MAPEH 10: Performing Arts — Agatha Janne Babia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        stage: {
+                            dark: '#140507',
+                            navy: '#24080c',
+                            velvet: '#5e0b15',
+                            crimson: '#8a1120',
+                            gold: '#f5b942',
+                            amber: '#d97706',
+                            cream: '#fdf8f0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html,
+        body {
+            background-color: #000000;
+            color: #fdf6ec;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .spotlight-bg {
+            background-color: #000000;
+        }
+        .velvet-card {
+            background: linear-gradient(145deg, rgba(46, 10, 16, 0.94), rgba(26, 6, 9, 0.98));
+            border: 1px solid rgba(245, 185, 66, 0.28);
+            box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.75);
+        }
+        .velvet-card:hover {
+            border-color: rgba(245, 185, 66, 0.65);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #140507; }
+        ::-webkit-scrollbar-thumb { background: #7f1d1d; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f5b942; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col spotlight-bg selection:bg-amber-400 selection:text-stage-dark">
+
+    <!-- Top Red & Gold Navigation Bar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-amber-400 border-b border-amber-400/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 text-left group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-red-700 p-0.5 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-[#24080c] rounded-[10px] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M4 5c0-1.1.9-2 2-2h6c1.1 0 2 .9 2 2v5c0 3.3-2.7 6-6 6s-6-2.7-6-6V5z"/>
+                                <path d="M7 8h.01M11 8h.01M7 11.5c1 1 3 1 4 0"/>
+                                <path d="M14 9h4c1.1 0 2 .9 2 2v4c0 3.3-2.7 6-6 6-1.4 0-2.7-.5-3.7-1.3"/>
+                                <path d="M14 16c1-.8 2.5-.8 3.5 0"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg sm:text-xl tracking-wide text-stage-dark block leading-none">ENTABLADO 10</span>
+                        <span class="text-[11px] uppercase tracking-widest text-stage-dark/80 font-medium">MAPEH 10 • Performing Arts</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-1.5 bg-red-950/50 p-1.5 rounded-2xl border border-amber-400/20" aria-label="Main Navigation">
+                    <a href="index.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-amber-100/85 hover:text-amber-300 hover:bg-red-900/40 transition-all">Home</a>
+                    <a href="lessons.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-amber-100/85 hover:text-amber-300 hover:bg-red-900/40 transition-all">Lessons</a>
+                    <a href="activities.html" class="px-4 py-2 rounded-xl text-sm font-bold bg-gradient-to-r from-amber-400 to-yellow-500 text-stage-dark shadow-md">Activities & Games</a>
+                    <a href="resources.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-amber-100/85 hover:text-amber-300 hover:bg-red-900/40 transition-all">Resources</a>
+                    <a href="about.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-amber-100/85 hover:text-amber-300 hover:bg-red-900/40 transition-all">About Creator</a>
+                </nav>
+
+                <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2.5 rounded-xl bg-red-950/70 border border-amber-400/30 text-amber-300" aria-label="Open Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-amber-400/20 space-y-1.5">
+                <a href="index.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-amber-100 hover:bg-red-900/40">Home</a>
+                <a href="lessons.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-amber-100 hover:bg-red-900/40">Lessons</a>
+                <a href="activities.html" class="block w-full px-4 py-3 rounded-xl text-sm font-bold bg-amber-400 text-stage-dark">Activities & Mini-Games</a>
+                <a href="resources.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-amber-100 hover:bg-red-900/40">Resources & Flashcards</a>
+                <a href="about.html" class="block w-full px-4 py-3 rounded-xl text-sm font-semibold text-amber-100 hover:bg-red-900/40">About Creator (Agatha)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Custom Toast Notification Banner -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-[#2b090e] border-2 border-amber-400 text-amber-50 px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3">
+        <span class="text-xl">🎭</span>
+        <p id="toast-message" class="text-sm font-medium"></p>
+    </div>
+
+    <!-- MAIN CONTENT: PAGE 3 (ACTIVITIES & MINI-GAMES) -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
+        <div class="border-b border-amber-400/25 pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Interactive Workshop</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Performing Arts Mini-Games</h1>
+                <p class="text-amber-100/85 mt-2 max-w-2xl text-sm sm:text-base">
+                    Put your MAPEH 10 theater knowledge to the test! Play the Stage Role Matcher, take the Musical Trivia Challenge, or generate your own Musical Concept.
+                </p>
+            </div>
+            <div class="px-4 py-2.5 rounded-2xl bg-amber-400/15 border border-amber-400/45 text-amber-300 text-sm font-bold self-start">
+                🏆 Total Stars Earned: <span id="total-stars">0</span>
+            </div>
+        </div>
+
+        <!-- MINI-GAME 1: BACKSTAGE ROLE MATCHER -->
+        <div class="velvet-card rounded-3xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold">Mini-Game 1</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">🎭 Backstage Role Matcher</h2>
+                    <p class="text-sm text-amber-100/80 mt-1">Read the backstage scenario below and click the correct stage production role responsible!</p>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs uppercase tracking-wider text-amber-200/75 block">Score</span>
+                    <span id="role-game-score" class="font-serif text-2xl font-bold text-amber-400">0 / 6</span>
+                </div>
+            </div>
+
+            <div id="role-game-box" class="p-6 rounded-2xl bg-[#1a0609] border border-amber-400/25 space-y-5">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- MINI-GAME 2: MUSICAL THEATER & MAPEH 10 TRIVIA -->
+        <div class="velvet-card rounded-3xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-red-600/35 text-amber-200 border border-amber-400/30 text-xs font-bold">Mini-Game 2</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">🎶 Musical Theater & MAPEH 10 Quiz</h2>
+                    <p class="text-sm text-amber-100/80 mt-1">Questions covering Hamilton, Ang Huling El Bimbo, Epic: The Musical, and Philippine Theater!</p>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs uppercase tracking-wider text-amber-200/75 block">Score</span>
+                    <span id="trivia-score" class="font-serif text-2xl font-bold text-amber-400">0 / 6</span>
+                </div>
+            </div>
+
+            <div id="trivia-game-box" class="p-6 rounded-2xl bg-[#1a0609] border border-amber-400/25 space-y-5">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- CREATIVE ACTIVITY 3: BUILD YOUR OWN MINI-MUSICAL PITCH -->
+        <div class="velvet-card rounded-3xl p-6 sm:p-8 space-y-6">
+            <div>
+                <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold">Creative Activity 3</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">✍️ Build Your Own Mini-Musical Pitch</h2>
+                <p class="text-sm text-amber-100/80 mt-1">Inspired by Agatha's dream of creating her own musical—customize your show elements below to generate a Red & Gold Playbill Pitch!</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-6 items-start">
+                <div class="lg:col-span-6 space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">1. Working Musical Title</label>
+                        <input id="pitch-title-input" type="text" placeholder="e.g., Tala ng Entablado" value="Tala ng Entablado" class="w-full px-4 py-3 rounded-xl bg-red-950/60 border border-amber-400/25 text-white placeholder-white/40 focus:outline-none focus:border-amber-400 text-sm">
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">2. Musical Style / Genre</label>
+                            <select id="pitch-genre" class="w-full px-4 py-3 rounded-xl bg-[#24080c] border border-amber-400/25 text-white focus:outline-none focus:border-amber-400 text-sm">
+                                <option value="OPM Pop-Rock Jukebox">OPM Pop-Rock Jukebox</option>
+                                <option value="Hip-Hop & Historical Drama">Hip-Hop & Historical Drama</option>
+                                <option value="Mythological Orchestral Saga">Mythological Orchestral Saga</option>
+                                <option value="Contemporary Filipino Folk-Opera">Contemporary Filipino Folk-Opera</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">3. Stage Setting</label>
+                            <select id="pitch-setting" class="w-full px-4 py-3 rounded-xl bg-[#24080c] border border-amber-400/25 text-white focus:outline-none focus:border-amber-400 text-sm">
+                                <option value="A historic Manila theater in the 1990s">Historic Manila Theater (1990s)</option>
+                                <option value="A stormy island voyage across ancient seas">Stormy Ancient Island Voyage</option>
+                                <option value="A vibrant Filipino high school arts festival">High School Arts Festival</option>
+                                <option value="A starlit rooftop overlooking Intramuros">Starlit Rooftop in Intramuros</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">4. Central Theme</label>
+                        <select id="pitch-theme" class="w-full px-4 py-3 rounded-xl bg-[#24080c] border border-amber-400/25 text-white focus:outline-none focus:border-amber-400 text-sm">
+                            <option value="Chasing artistic dreams despite self-doubt">Chasing artistic dreams despite self-doubt</option>
+                            <option value="Unbreakable friendship across decades">Unbreakable friendship across decades</option>
+                            <option value="Courage, sacrifice, and finding your way home">Courage, sacrifice, and finding your way home</option>
+                            <option value="Using music and voice to spark social change">Using music and voice to spark social change</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <button onclick="generateMusicalPitch()" class="px-5 py-3 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-stage-dark font-bold text-sm hover:brightness-110 transition-all">
+                            ✨ Generate Playbill Card
+                        </button>
+                        <button onclick="randomizeMusicalPitch()" class="px-5 py-3 rounded-xl bg-red-950/70 hover:bg-red-900/70 border border-amber-400/35 text-amber-200 font-semibold text-sm transition-all">
+                            🎲 Randomize Idea
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Generated Red & Gold Playbill Preview Card -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl overflow-hidden border-2 border-amber-400 bg-gradient-to-b from-[#450711] to-[#1a0609] shadow-2xl">
+                        <div class="bg-gradient-to-r from-amber-400 to-yellow-500 text-stage-dark px-5 py-2.5 flex items-center justify-between">
+                            <span class="font-serif font-extrabold tracking-widest text-sm uppercase">PLAYBILL • ORIGINAL CONCEPT</span>
+                            <span class="text-xs font-bold">MAPEH 10 STUDIO</span>
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 id="out-title" class="font-serif text-3xl font-extrabold text-amber-300">Tala ng Entablado</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span id="out-genre" class="px-3 py-1 rounded-full bg-red-700/40 border border-amber-400/40 text-amber-200 text-xs font-semibold">OPM Pop-Rock Jukebox</span>
+                                <span id="out-setting" class="px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-amber-200 text-xs font-semibold">Historic Manila Theater (1990s)</span>
+                            </div>
+                            <p id="out-synopsis" class="text-sm text-amber-50/90 leading-relaxed bg-black/25 p-4 rounded-xl border border-amber-400/20">
+                                Set in a historic Manila theater in the 1990s, this OPM Pop-Rock Jukebox production explores chasing artistic dreams despite self-doubt through unforgettable ensemble harmonies and dramatic spotlight staging.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <span class="text-xs text-amber-200/75">Ready for your MAPEH 10 performance task!</span>
+                                <button onclick="copyPitchText()" class="px-3.5 py-1.5 rounded-lg bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/40 text-amber-300 text-xs font-bold transition-all">
+                                    📋 Copy Concept
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Red & Gold Footer -->
+    <footer class="border-t border-amber-400/25 bg-[#0e0305] py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-serif font-bold text-amber-300 text-base">ENTABLADO 10 — MAPEH 10 Performing Arts</p>
+                <p class="text-xs text-amber-100/70 mt-0.5">Created with passion by <strong>Agatha Janne Babia</strong> • Grade 10 CAELUS • TLE Project</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 text-xs font-semibold text-amber-200/85">
+                <a href="index.html" class="hover:text-amber-400">Home</a>
+                <span>•</span>
+                <a href="lessons.html" class="hover:text-amber-400">Lessons</a>
+                <span>•</span>
+                <a href="activities.html" class="text-amber-400 underline">Activities</a>
+                <span>•</span>
+                <a href="resources.html" class="hover:text-amber-400">Resources</a>
+                <span>•</span>
+                <a href="about.html" class="hover:text-amber-400">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let toastTimer = null;
+        function showToast(message) {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-message').textContent = message;
+            box.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => box.classList.add('hidden'), 3500);
+        }
+
+        let totalStars = 0;
+        function addStar() {
+            totalStars++;
+            document.getElementById('total-stars').textContent = totalStars;
+        }
+
+        // Mini-Game 1: Backstage Role Matcher
+        const roleQuestions = [
+            {
+                scenario: "During a tense storm scene in Epic: The Musical, the stage turns deep ocean blue with sudden flashes of bright white lightning.",
+                answer: "Lighting Designer",
+                options: ["Lighting Designer", "Playwright", "Costume Designer", "Choreographer"]
+            },
+            {
+                scenario: "Rehearsing the rapid-fire hip-hop ensemble numbers in Hamilton so every dancer moves in sync around the rotating turntable.",
+                answer: "Choreographer",
+                options: ["Set Designer", "Choreographer", "Musical Director", "Production Manager"]
+            },
+            {
+                scenario: "Writing the spoken dialogue, lyrics, and dramatic script structure for an original Filipino stage play.",
+                answer: "Playwright",
+                options: ["Lighting Designer", "Director", "Playwright", "Costume Designer"]
+            },
+            {
+                scenario: "Designing 18th-century colonial coats for Hamilton or 1990s college outfits for Ang Huling El Bimbo.",
+                answer: "Costume Designer",
+                options: ["Costume Designer", "Set Designer", "Musical Director", "Choreographer"]
+            },
+            {
+                scenario: "Guiding the actors' emotional delivery, blocking on stage, and overall artistic vision of the performance.",
+                answer: "Director",
+                options: ["Production Manager", "Director", "Lighting Designer", "Playwright"]
+            },
+            {
+                scenario: "Coaching the singers on four-part vocal harmonies and conducting the live orchestra pit during the show.",
+                answer: "Musical Director",
+                options: ["Set Designer", "Choreographer", "Musical Director", "Costume Designer"]
+            }
+        ];
+
+        let roleIdx = 0, roleScore = 0, roleAnswered = false;
+
+        function renderRoleQuestion() {
+            const box = document.getElementById('role-game-box');
+            if (roleIdx >= roleQuestions.length) {
+                box.innerHTML = `
+                    <div class="text-center py-6 space-y-4">
+                        <div class="text-4xl">🎉🎭</div>
+                        <h3 class="font-serif text-2xl font-bold text-amber-300">Bravo! Backstage Role Matcher Complete!</h3>
+                        <p class="text-amber-100/85">You scored <strong class="text-amber-400">${roleScore} out of ${roleQuestions.length}</strong>!</p>
+                        <button onclick="resetRoleGame()" class="px-6 py-2.5 rounded-xl bg-amber-400 text-stage-dark font-bold text-sm hover:brightness-110">Play Again</button>
+                    </div>`;
+                return;
+            }
+            roleAnswered = false;
+            const current = roleQuestions[roleIdx];
+            box.innerHTML = `
+                <div class="flex items-center justify-between text-xs text-amber-300/85">
+                    <span>Scenario ${roleIdx + 1} of ${roleQuestions.length}</span>
+                    <button onclick="resetRoleGame()" class="underline hover:text-amber-300">Restart Game</button>
+                </div>
+                <p class="text-base sm:text-lg font-medium text-white leading-relaxed">"${current.scenario}"</p>
+                <div class="grid sm:grid-cols-2 gap-3" id="role-options-container"></div>
+                <div id="role-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>`;
+            const container = document.getElementById('role-options-container');
+            current.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = "p-3.5 rounded-xl bg-red-950/60 hover:bg-amber-400/20 border border-amber-400/25 hover:border-amber-400 text-left text-sm font-semibold text-amber-50 transition-all";
+                btn.textContent = opt;
+                btn.onclick = () => checkRoleAnswer(opt, btn);
+                container.appendChild(btn);
+            });
+        }
+
+        function checkRoleAnswer(selected, btnElement) {
+            if (roleAnswered) return;
+            roleAnswered = true;
+            const current = roleQuestions[roleIdx];
+            const feedback = document.getElementById('role-feedback');
+            feedback.classList.remove('hidden');
+            if (selected === current.answer) {
+                roleScore++;
+                addStar();
+                document.getElementById('role-game-score').textContent = `${roleScore} / ${roleQuestions.length}`;
+                btnElement.className = "p-3.5 rounded-xl bg-amber-400/30 border-2 border-amber-300 text-left text-sm font-bold text-amber-200";
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-amber-400/20 border border-amber-300/50 text-amber-100 flex items-center justify-between gap-3";
+                feedback.innerHTML = `<span>✅ Spot on! That is the job of the <strong>${current.answer}</strong>.</span><button onclick="nextRoleQuestion()" class="px-4 py-1.5 rounded-lg bg-amber-400 text-stage-dark font-bold text-xs shrink-0">Next →</button>`;
+            } else {
+                btnElement.className = "p-3.5 rounded-xl bg-red-600/40 border-2 border-red-400 text-left text-sm font-bold text-red-200";
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-red-900/50 border border-red-400/50 text-red-100 flex items-center justify-between gap-3";
+                feedback.innerHTML = `<span>❌ Not quite! The correct role is <strong>${current.answer}</strong>.</span><button onclick="nextRoleQuestion()" class="px-4 py-1.5 rounded-lg bg-amber-400 text-stage-dark font-bold text-xs shrink-0">Next →</button>`;
+            }
+        }
+        function nextRoleQuestion() { roleIdx++; renderRoleQuestion(); }
+        function resetRoleGame() {
+            roleIdx = 0; roleScore = 0;
+            document.getElementById('role-game-score').textContent = `0 / ${roleQuestions.length}`;
+            renderRoleQuestion();
+        }
+
+        // Mini-Game 2: Musical Theater Trivia
+        const triviaQuestions = [
+            {
+                q: "Who created, wrote, and starred as the title character in the Broadway musical 'Hamilton'?",
+                answer: "Lin-Manuel Miranda",
+                options: ["Lin-Manuel Miranda", "Jorge Rivera-Herrans", "Andrew Lloyd Webber", "Ryan Cayabyab"]
+            },
+            {
+                q: "Which iconic Filipino band's songs power the hit musical 'Ang Huling El Bimbo'?",
+                answer: "Eraserheads",
+                options: ["Parokya ni Edgar", "Eraserheads", "Aegis", "Rivermaya"]
+            },
+            {
+                q: "'Epic: The Musical' by Jorge Rivera-Herrans is a sung-through adaptation of which ancient Greek epic?",
+                answer: "Homer's The Odyssey",
+                options: ["Sophocles' Antigone", "Homer's The Odyssey", "Virgil's Aeneid", "Euripides' Medea"]
+            },
+            {
+                q: "Which Philippine theater group staged 'Rak of Aegis' and uses theater for social education?",
+                answer: "PETA (Philippine Educational Theater Association)",
+                options: ["PETA (Philippine Educational Theater Association)", "Repertory Philippines", "Philippine Opera Company", "Trumpets"]
+            },
+            {
+                q: "Who composed the music for 'Noli Me Tangere: The Opera', the first full-length Filipino opera?",
+                answer: "Felipe Padilla de León",
+                options: ["Felipe Padilla de León", "Nicanor Abelardo", "Lucio San Pedro", "Levi Celerio"]
+            },
+            {
+                q: "What theater term refers to the complete script and lyrics of an opera or musical play?",
+                answer: "Libretto",
+                options: ["Overture", "Libretto", "Blocking", "Aria"]
+            }
+        ];
+
+        let triviaIdx = 0, triviaScore = 0, triviaAnswered = false;
+
+        function renderTriviaQuestion() {
+            const box = document.getElementById('trivia-game-box');
+            if (triviaIdx >= triviaQuestions.length) {
+                box.innerHTML = `
+                    <div class="text-center py-6 space-y-4">
+                        <div class="text-4xl">🌟🎶</div>
+                        <h3 class="font-serif text-2xl font-bold text-amber-300">Standing Ovation! Trivia Complete!</h3>
+                        <p class="text-amber-100/85">You scored <strong class="text-amber-400">${triviaScore} out of ${triviaQuestions.length}</strong>!</p>
+                        <button onclick="resetTriviaGame()" class="px-6 py-2.5 rounded-xl bg-amber-400 text-stage-dark font-bold text-sm hover:brightness-110">Play Again</button>
+                    </div>`;
+                return;
+            }
+            triviaAnswered = false;
+            const current = triviaQuestions[triviaIdx];
+            box.innerHTML = `
+                <div class="flex items-center justify-between text-xs text-amber-300/85">
+                    <span>Question ${triviaIdx + 1} of ${triviaQuestions.length}</span>
+                    <button onclick="resetTriviaGame()" class="underline hover:text-amber-300">Restart Quiz</button>
+                </div>
+                <h3 class="text-base sm:text-lg font-semibold text-white leading-relaxed">${current.q}</h3>
+                <div class="grid sm:grid-cols-2 gap-3" id="trivia-options-container"></div>
+                <div id="trivia-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>`;
+            const container = document.getElementById('trivia-options-container');
+            current.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = "p-3.5 rounded-xl bg-red-950/60 hover:bg-amber-400/20 border border-amber-400/25 hover:border-amber-400 text-left text-sm font-semibold text-amber-50 transition-all";
+                btn.textContent = opt;
+                btn.onclick = () => checkTriviaAnswer(opt, btn);
+                container.appendChild(btn);
+            });
+        }
+
+        function checkTriviaAnswer(selected, btnElement) {
+            if (triviaAnswered) return;
+            triviaAnswered = true;
+            const current = triviaQuestions[triviaIdx];
+            const feedback = document.getElementById('trivia-feedback');
+            feedback.classList.remove('hidden');
+            if (selected === current.answer) {
+                triviaScore++;
+                addStar();
+                document.getElementById('trivia-score').textContent = `${triviaScore} / ${triviaQuestions.length}`;
+                btnElement.className = "p-3.5 rounded-xl bg-amber-400/30 border-2 border-amber-300 text-left text-sm font-bold text-amber-200";
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-amber-400/20 border border-amber-300/50 text-amber-100 flex items-center justify-between gap-3";
+                feedback.innerHTML = `<span>🎉 Correct! <strong>${current.answer}</strong> is right!</span><button onclick="nextTriviaQuestion()" class="px-4 py-1.5 rounded-lg bg-amber-400 text-stage-dark font-bold text-xs shrink-0">Next →</button>`;
+            } else {
+                btnElement.className = "p-3.5 rounded-xl bg-red-600/40 border-2 border-red-400 text-left text-sm font-bold text-red-200";
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-red-900/50 border border-red-400/50 text-red-100 flex items-center justify-between gap-3";
+                feedback.innerHTML = `<span>❌ Good try! The correct answer is <strong>${current.answer}</strong>.</span><button onclick="nextTriviaQuestion()" class="px-4 py-1.5 rounded-lg bg-amber-400 text-stage-dark font-bold text-xs shrink-0">Next →</button>`;
+            }
+        }
+        function nextTriviaQuestion() { triviaIdx++; renderTriviaQuestion(); }
+        function resetTriviaGame() {
+            triviaIdx = 0; triviaScore = 0;
+            document.getElementById('trivia-score').textContent = `0 / ${triviaQuestions.length}`;
+            renderTriviaQuestion();
+        }
+
+        // Activity 3: Musical Pitch Generator
+        function generateMusicalPitch() {
+            const title = document.getElementById('pitch-title-input').value.trim() || "Untitled Spotlight Musical";
+            const genre = document.getElementById('pitch-genre').value;
+            const setting = document.getElementById('pitch-setting').value;
+            const theme = document.getElementById('pitch-theme').value;
+            document.getElementById('out-title').textContent = title;
+            document.getElementById('out-genre').textContent = genre;
+            document.getElementById('out-setting').textContent = setting;
+            document.getElementById('out-synopsis').textContent =
+                `Set in ${setting.toLowerCase()}, "${title}" is an original ${genre} production exploring ${theme.toLowerCase()} through soaring vocal numbers, expressive choreography, and dramatic spotlight staging.`;
+            addStar();
+            showToast("Playbill concept updated! +1 Star earned.");
+        }
+
+        function randomizeMusicalPitch() {
+            const sampleTitles = ["Alon at Bituin", "Kundiman ng Bukas", "Sa Ilalim ng Entablado", "Awit ng Layag", "Sinag ng Tanghalan"];
+            const genreEl = document.getElementById('pitch-genre');
+            const settingEl = document.getElementById('pitch-setting');
+            const themeEl = document.getElementById('pitch-theme');
+            document.getElementById('pitch-title-input').value = sampleTitles[Math.floor(Math.random() * sampleTitles.length)];
+            genreEl.selectedIndex = Math.floor(Math.random() * genreEl.options.length);
+            settingEl.selectedIndex = Math.floor(Math.random() * settingEl.options.length);
+            themeEl.selectedIndex = Math.floor(Math.random() * themeEl.options.length);
+            generateMusicalPitch();
+        }
+
+        function copyPitchText() {
+            const title = document.getElementById('out-title').textContent;
+            const synopsis = document.getElementById('out-synopsis').textContent;
+            const tempArea = document.createElement('textarea');
+            tempArea.value = `PLAYBILL CONCEPT: ${title}\n${synopsis}`;
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            try {
+                document.execCommand('copy');
+                showToast("Musical concept copied to your clipboard!");
+            } catch (err) {
+                showToast("Select the text to copy.");
+            }
+            document.body.removeChild(tempArea);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderRoleQuestion();
+            renderTriviaQuestion();
+        });
+    </script>
+</body>
+</html>
+</body>
+</html>
